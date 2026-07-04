@@ -24,8 +24,11 @@
     <!-- Header -->
     <header class="header">
         <div class="container-fluid px-4 d-flex justify-content-between align-items-center">
-            <a href="index.html" class="navbar-brand">
-                <i class="bi bi-balloon-fill text-primary"></i> <span class="text-primary">Bounce</span> <span class="text-main">Elite</span>
+            <a href="index.html" class="navbar-brand d-flex align-items-center gap-2 text-decoration-none">
+                <div class="bg-primary text-white rounded d-flex align-items-center justify-content-center" style="width: 38px; height: 38px;">
+                    <i class="bi bi-balloon-heart-fill fs-5"></i>
+                </div>
+                <span class="fs-4 fw-bold text-main" style="letter-spacing: -0.5px;">Bounce<span class="text-primary">Elite</span></span>
             </a>
 
             <nav class="d-none d-xl-flex align-items-center">
@@ -46,7 +49,8 @@
                     <i class="bi bi-moon-fill"></i>
                 </button>
                 <button class="rtl-toggle btn btn-sm btn-outline-secondary" aria-label="Toggle RTL">RTL</button>
-                <a href="signup.html" class="btn-premium btn-sm">Sign Up</a>
+                <a href="login.html" class="btn-outline-premium btn-sm ms-2 fw-medium">Login</a>
+                <a href="signup.html" class="btn-premium btn-sm ms-2 fw-medium">Sign Up</a>
             </div>
 
             <!-- Mobile Menu Toggle -->
@@ -60,7 +64,12 @@
     <!-- Mobile Offcanvas Menu -->
     <div class="offcanvas offcanvas-end bg-main" tabindex="-1" id="mobileMenu">
         <div class="offcanvas-header border-bottom">
-            <h5 class="offcanvas-title text-primary"><i class="bi bi-balloon-fill"></i> BounceElite</h5>
+            <h5 class="offcanvas-title fw-bold text-main d-flex align-items-center gap-2">
+                <div class="bg-primary text-white rounded d-flex align-items-center justify-content-center" style="width: 32px; height: 32px;">
+                    <i class="bi bi-balloon-heart-fill fs-6"></i>
+                </div>
+                Bounce<span class="text-primary">Elite</span>
+            </h5>
             <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
         </div>
         <div class="offcanvas-body">
@@ -75,7 +84,8 @@
                 <li class="nav-item"><a href="dashboard.html" class="nav-link">Dashboard</a></li>
             </ul>
             <div class="d-flex flex-column gap-3">
-                <a href="signup.html" class="btn-premium w-100 text-center">Sign Up</a>
+                <a href="login.html" class="btn-outline-premium w-100 text-center fw-medium">Login</a>
+                <a href="signup.html" class="btn-premium w-100 text-center fw-medium">Sign Up</a>
             </div>
             <div class="header-actions mt-4">
                 <button class="theme-toggle btn btn-outline-secondary w-100"><i class="bi bi-moon-fill"></i> Toggle
@@ -87,7 +97,7 @@
 
     <!-- 1. Premium Hero (Parallax + Floating Elements) -->
     <section class="hero-wrapper"
-        style="background-image: url('https://picsum.photos/seed/home1/1920/1080'); background-attachment: fixed;">
+        style="background-image: url('https://images.unsplash.com/photo-1514525253161-7a46d19cd819?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80'); background-attachment: fixed;">
         <div class="hero-overlay"></div>
         <div class="container hero-content text-center text-md-start">
             <div class="row align-items-center">
@@ -253,25 +263,25 @@
             <div class="row position-relative">
                 <div class="col-md-3 text-center fade-up stagger-1">
                     <div class="bg-primary text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3"
-                        style="width:80px; height:80px; font-size:2rem;">1</div>
+                        style="width:80px; height:80px; font-size:2rem;"><i class="bi bi-search"></i></div>
                     <h5 class="fw-bold">Browse & Select</h5>
                     <p class="small">Choose from our premium inventory based on your event needs.</p>
                 </div>
                 <div class="col-md-3 text-center fade-up stagger-2">
                     <div class="bg-primary text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3"
-                        style="width:80px; height:80px; font-size:2rem;">2</div>
+                        style="width:80px; height:80px; font-size:2rem;"><i class="bi bi-calendar-check-fill"></i></div>
                     <h5 class="fw-bold">Check Availability</h5>
                     <p class="small">Use our real-time calendar to ensure your date is open.</p>
                 </div>
                 <div class="col-md-3 text-center fade-up stagger-3">
                     <div class="bg-primary text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3"
-                        style="width:80px; height:80px; font-size:2rem;">3</div>
+                        style="width:80px; height:80px; font-size:2rem;"><i class="bi bi-credit-card-fill"></i></div>
                     <h5 class="fw-bold">Secure Booking</h5>
                     <p class="small">Pay online instantly and receive automated confirmations.</p>
                 </div>
                 <div class="col-md-3 text-center fade-up stagger-4">
                     <div class="bg-primary text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3"
-                        style="width:80px; height:80px; font-size:2rem;">4</div>
+                        style="width:80px; height:80px; font-size:2rem;"><i class="bi bi-truck"></i></div>
                     <h5 class="fw-bold">We Deliver & Setup</h5>
                     <p class="small">Our team handles delivery, safe installation, and teardown.</p>
                 </div>
